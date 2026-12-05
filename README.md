@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | KIRAN| **Reg. No.:** |26016835 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 5/12/2026| **Batch / Section:** |26ODJ102 |
 
 ---
 
