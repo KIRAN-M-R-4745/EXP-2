@@ -115,16 +115,22 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
 
 ## MODEL GRAPH
+<img width="941" height="1280" alt="image" src="https://github.com/user-attachments/assets/481a20fa-e533-43fe-a17e-d257833208c6" />
+
 
 ### A. Open circuit characteristics (If vs Eg)
 
 *[ Paste / draw the OCC graph here ]*
 
 **Figure 4:** Open circuit characteristics
+<img width="1280" height="884" alt="image" src="https://github.com/user-attachments/assets/6a69d087-f279-42c4-9e78-f78f676e781c" />
+
 
 ### B. Load characteristics (IL vs VL)
 
 *[ Paste / draw the load characteristics graph here ]*
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/d509b8f4-90f5-4f25-bd5f-864b6b006159" />
+
 
 **Figure 5:** Load characteristics
 
