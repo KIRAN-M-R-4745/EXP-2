@@ -11,7 +11,7 @@
 To conduct the open circuit and load test on a D.C. shunt generator and to obtain its open circuit (OCC) and load characteristics.
 
 ## APPARATUS REQUIRED
-
+  
 | S. No. | Apparatus | Range | Type | Quantity |
 |:---:|:---:|:---:|:---:|:---:|
 | 1 | Voltmeter | (0–300) V | MC | 1 |
